@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>form</title>
+</head>
+<body>
+	<form method="post">
+		<!--单行文本框-->
+		姓名：<input type="text" value="最多六个字符" maxlength="6" size="30" name="这是一个单行文本框"><br /><br />
+		<!--value:默认值；size:文本框长度；maxlength:最多可输入字符数-->
+		<!--密码文本框-->
+		密码：<input type="password" maxlength="6"/><br />
+		<!--单选框-->
+		性别：<input type="radio" name="gender" value="男" />男
+		<input type="radio" name="gender" value="女"/>女
+		<br/>
+		年龄：<input type="radio" name="age" value="0-12" />0-12
+		<input type="radio" name="age" value="12-18" checked />12-18
+		<input type="radio" name="age" value="19-30" />19-30
+		<input type="radio" name="age" value="30-100"/>30-100
+		<!--checked:默认选中-->
+		<!--复选框-->	
+		<br/>
+		水果：<input type="checkbox" name="fruit" value="苹果" />苹果
+		<input type="checkbox" name="fruit" value="香蕉" checked />12-18
+		<input type="checkbox" name="fruit" value="橘子" />橘子
+		<input type="checkbox" name="fruit" value="西瓜"/>西瓜
+		<br />
+		<!--重置按钮-->
+		<input type="reset" value="重置按钮" />
+		<!--提交按钮-->
+		<input type="submit" value="提交按钮" />
+		<!--文件-->
+		<br />
+		<input type="file" />
+	</form>
+	<br />
+
+	<form>
+		<!--多行文本框-->
+		<textarea rows="5" cols="20">这是一个多行文本框</textarea><br />
+		<!--HTML有3种文本框：单行文本框、密码文本框、多行文本框。
+		单行文本框和密码文本框使用的都是input标签，
+		多行文本框使用的是textarea标签-->
+		
+		<!--这是一个选择器-->
+		<select multiple size="3">
+			<option>HTML</option>
+			<option>CSS</option>
+			<option selected>java</option>
+			<option>JavaScript</option>
+		</select>
+		<!--下拉列表只能选择一项。如果想要同时选取多项，首先要设置multiple属性，然后使用“Ctrl+鼠标左键”来选取。
+		size:设置下拉列表显示几个选项-->
+
+
+	</form>
+	<!--form标签常用属性：
+	1．name属性在一个页面中，表单可能不止一个，每一个form标签就是一个表单。为了区分这些表单，我们可以使用name属性来给表单命名。
+	2．method属性在form标签中，method属性用于指定表单数据使用哪一种http提交方法。method属性取值有两个：一个是“get”，另外一个是“post”。get的安全性较差，而post的安全性较好。所以在实际开发中，大多数情况下我们都是使用post。
+	3．action属性在form标签中，action属性用于指定表单数据提交到哪一个地址进行处理。
+	4．target属性form标签的target属性与a标签的target属性是一样的，都是用来指定窗口的打开方式。一般情况下，我们只会用到“_blank”这一个属性值。
+	-->
+</body>
+</html>

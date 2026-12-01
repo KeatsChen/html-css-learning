@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Document</title>
+	<style type="text/css">
+		.box{
+			width: 360px;
+			margin:100px auto; 
+			font-size: 14px;
+			border: 1px solid #ccc;
+		}
+		/*操作当前元素中第一个字*/
+		.box::first-letter{
+			font-size: 24px;
+			color: red;
+		}
+		/*操作当前元素第一行*/
+		.box::first-line{
+			color: blue;
+		}
+		/*在当前元素最前面（before）/最后面（after）插入文字，必须将文字放在content里*/
+		.box::before{
+			content: "你好吗？"
+		}
+	</style>
+</head>
+<body>
+	<div class="box">陈飞宇，2000年4月9日出生于美国，中国大陆男演员，就读于北京电影学院。2017年7月，主演青春校园电影《秘果》，从而正式进入演艺圈。2018年，凭借古装玄幻剧《将夜》宁缺一角，获得阅文超级IP风云盛典超级IP新人演员奖。2019年6月7日，主演的青春片《最好的我们》上映，凭借“余淮”一角，获得日本东京电影节金鹤奖最佳新人奖、最具人气男演员奖、第11届澳门国际电影节金莲花优秀新人奖。</div>	
+</body>
+</html>

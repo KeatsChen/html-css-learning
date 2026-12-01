@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>列表样式属性案例</title>
+	<style>
+		/*第一步：给div设置一个边距，并且让这个div在浏览器中居中显示*/
+		body{
+			font-size: 24px;
+			color: red;
+		}
+		.box{
+			width: 600px;
+			border: 1px solid #000;
+			/*外边距:盒子与盒子之间的距离margin*/
+			margin-right: auto;
+			margin-left: auto;
+		}
+		.box h2{	
+			font-size: 30px;
+			margin-left: 18px;
+			border: 1px solid #000;
+			height: 40px;
+			line-height: 40px;
+			color:red;
+		}
+		.box ul li{
+			height: auto;
+			line-height: 40px;
+			/*粗细 线形 颜色*/
+			border: 1px solid #f00;
+			list-style: none;
+			background-image: url(./img/sina.png);
+			background-repeat: no-repeat;
+			background-position: 0% 50%;
+			padding-left: 20px;
+			overflow-wrap: break-word;
+		}
+		a:link,a:visited{
+			color:green;
+			text-decoration: none;
+		}
+		a:hover{
+			color:blue;
+			text-decoration: 
+		}
+	</style>
+
+</head>
+<body>
+	<div class="box">
+		<h2>频道推荐</h2>
+		<ul>
+			<li><a href="#">啦啦啦啦啦啦啊啦啦啦，啦啦啦啦啦啦啦。</a></li>
+			<li><a href="#">https://developer.aliyun.com/learning/course/611/detail/9188?spm=a2c6h.21258778.0.0.5ece679atRZwFH&accounttraceid=d82d12eec50c4e1a92f97f02f5e51fd2voqq啦啦啦啦啦啦啊啦啦啦，啦啦啦啦啦啦啦。</a></li>
+			<li><a href="#">啦啦啦啦啦啦啊啦啦啦，啦啦啦啦啦啦啦。</a></li>
+			<li><a href="#">啦啦啦啦啦啦啊啦啦啦，啦啦啦啦啦啦啦。</a></li>
+			<li><a href="#">啦啦啦啦啦啦啊啦啦啦，啦啦啦啦啦啦啦。</a></li>
+			<li><a href="#">啦啦啦啦啦啦啊啦啦啦，啦啦啦啦啦啦啦。</a></li>
+			<li><a href="#">啦啦啦啦啦啦啊啦啦啦，啦啦啦啦啦啦啦。</a></li>
+		</ul>
+	</div>
+</body>
+</html>
