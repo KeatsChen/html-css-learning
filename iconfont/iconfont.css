@@ -1,0 +1,61 @@
+@font-face {
+  font-family: "iconfont"; /* Project id  */
+  src: url('iconfont.ttf?t=1796372577052') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-xiegang:before {
+  content: "\e68f";
+}
+
+.icon-ceshiyi:before {
+  content: "\1023f";
+}
+
+.icon-daihexiao:before {
+  content: "\10240";
+}
+
+.icon-fenlei:before {
+  content: "\10241";
+}
+
+.icon-huiyuan:before {
+  content: "\10242";
+}
+
+.icon-lipin:before {
+  content: "\10243";
+}
+
+.icon-dizhi:before {
+  content: "\10244";
+}
+
+.icon-rili:before {
+  content: "\10245";
+}
+
+.icon-shenfenzheng:before {
+  content: "\10246";
+}
+
+.icon-xueli:before {
+  content: "\10247";
+}
+
+.icon-wodeshoucang:before {
+  content: "\10248";
+}
+
+.icon-shengri:before {
+  content: "\10249";
+}
+

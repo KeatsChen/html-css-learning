@@ -1,0 +1,93 @@
+{
+  "id": "",
+  "name": "",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "29706304",
+      "name": "斜杠",
+      "font_class": "xiegang",
+      "unicode": "e68f",
+      "unicode_decimal": 59023
+    },
+    {
+      "icon_id": "48931867",
+      "name": "测试仪",
+      "font_class": "ceshiyi",
+      "unicode": "1023f",
+      "unicode_decimal": 66111
+    },
+    {
+      "icon_id": "48931870",
+      "name": "待核销",
+      "font_class": "daihexiao",
+      "unicode": "10240",
+      "unicode_decimal": 66112
+    },
+    {
+      "icon_id": "48931871",
+      "name": "分类",
+      "font_class": "fenlei",
+      "unicode": "10241",
+      "unicode_decimal": 66113
+    },
+    {
+      "icon_id": "48931875",
+      "name": "会员",
+      "font_class": "huiyuan",
+      "unicode": "10242",
+      "unicode_decimal": 66114
+    },
+    {
+      "icon_id": "48931876",
+      "name": "礼品",
+      "font_class": "lipin",
+      "unicode": "10243",
+      "unicode_decimal": 66115
+    },
+    {
+      "icon_id": "48931877",
+      "name": "地址",
+      "font_class": "dizhi",
+      "unicode": "10244",
+      "unicode_decimal": 66116
+    },
+    {
+      "icon_id": "48931879",
+      "name": "日历",
+      "font_class": "rili",
+      "unicode": "10245",
+      "unicode_decimal": 66117
+    },
+    {
+      "icon_id": "48931880",
+      "name": "身份证",
+      "font_class": "shenfenzheng",
+      "unicode": "10246",
+      "unicode_decimal": 66118
+    },
+    {
+      "icon_id": "48931881",
+      "name": "学历",
+      "font_class": "xueli",
+      "unicode": "10247",
+      "unicode_decimal": 66119
+    },
+    {
+      "icon_id": "48931886",
+      "name": "我的收藏",
+      "font_class": "wodeshoucang",
+      "unicode": "10248",
+      "unicode_decimal": 66120
+    },
+    {
+      "icon_id": "48931888",
+      "name": "生日",
+      "font_class": "shengri",
+      "unicode": "10249",
+      "unicode_decimal": 66121
+    }
+  ]
+}
